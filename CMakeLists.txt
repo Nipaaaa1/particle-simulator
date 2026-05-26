@@ -9,3 +9,7 @@ set(CMAKE_EXPORT_COMPILE_COMMANDS ON)
 add_executable(particle-simulator
     src/main.cpp
 )
+
+target_include_directories(particle-simulator PRIVATE
+    include
+)
